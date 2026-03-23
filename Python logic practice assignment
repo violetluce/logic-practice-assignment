@@ -1,0 +1,77 @@
+# Name: Violet Luce
+# Date: 3/23/2026
+
+# 1. Basic Selection Structure - Check if someone can get a driver's permit
+
+age = int(input("Enter your age: "))
+if age >= 15:
+    print("You can apply for a driver's permit.")
+else:
+    print("You are too young for a driver's permit.")
+
+print()  
+
+
+# 2. Relational Comparison Operators - Compare two numbers
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+print(f"{num1} == {num2}: {num1 == num2}")
+print(f"{num1} != {num2}: {num1 != num2}")
+print(f"{num1} < {num2}: {num1 < num2}")
+print(f"{num1} > {num2}: {num1 > num2}")
+print(f"{num1} <= {num2}: {num1 <= num2}")
+print(f"{num1} >= {num2}: {num1 >= num2}")
+
+print()
+
+
+# 3. AND Logic - Check if someone passes a class
+
+score = int(input("Enter your test score: "))
+attendance = int(input("Enter your attendance percentage: "))
+
+if score >= 70 and attendance >= 75:
+    print("You passed the class.")
+else:
+    print("You did not pass the class.")
+
+print()
+
+
+# 4. OR Logic - Check if someone can get a discount
+
+has_coupon = input("Do you have a coupon? (yes/no): ").lower()
+is_member = input("Are you a store member? (yes/no): ").lower()
+
+if has_coupon == "yes" or is_member == "yes":
+    print("You get a discount!")
+else:
+    print("No discount available.")
+
+print()
+
+
+# 5. NOT Logic - Check if someone can play in their game
+
+is_suspended = input("Are you suspended? (yes/no): ").lower()
+
+if not is_suspended == "yes":
+    print("You can play in the game.")
+else:
+    print("You cannot play because you are suspended.")
+
+print()
+
+
+# 6. Combining AND/OR with Precedence - Job qualification
+
+experience = int(input("Enter years of experience: "))
+has_degree = input("Do you have a degree? (yes/no): ").lower()
+certification = input("Do you have a certification? (yes/no): ").lower()
+
+if experience >= 2 and (has_degree == "yes" or certification == "yes"):
+    print("You qualify for the job.")
+else:
+    print("You do not qualify for the job.")
